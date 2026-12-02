@@ -1,7 +1,7 @@
 // All wedding details live here. Edit this file to change text, times or links.
 
-export const GROOM = 'Syed Sibt\u2011e\u2011Hassan'
-export const BRIDE = 'Daughter of Syed Dayyan Shah'
+export const GROOM = 'D/O Syed Dayyan Ahmed Shah'
+export const BRIDE = 'Syed Sibt\u2011e\u2011Hassan'
 
 export const FAMILY = 'All Family Members, Brothers, Sisters, Bhabhies & Cousins.'
 
@@ -17,8 +17,7 @@ export const BARAT = {
   // Pakistan Standard Time is UTC+5 and has no daylight saving.
   target: '2026-12-19T11:00:00+05:00',
   items: [
-    { emoji: '🌸', time: '11:00 AM', label: 'Sehra Bandi' },
-    { emoji: '🚗', time: '12:00 PM', label: 'Departure of Barat' },
+    { emoji: '🚗', time: '01:00 PM', label: 'Entry of Barat' },
     { emoji: '💍', time: '02:00 PM', label: 'Nikkah' },
     { emoji: '🕊️', time: '04:30 PM', label: 'Rukhsati' }
   ],
