@@ -1,7 +1,7 @@
 // All wedding details live here. Edit this file to change text, times or links.
 
-export const GROOM = 'D/O Syed Dayyan Ahmed Shah'
-export const BRIDE = 'Syed Sibt\u2011e\u2011Hassan'
+export const GROOM = 'Syed Sibt\u2011e\u2011Hassan'
+export const BRIDE = 'D/O Syed Dayyan Ahmed Shah'
 
 export const FAMILY = 'All Family Members, Brothers, Sisters, Bhabhies & Cousins.'
 
