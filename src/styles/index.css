@@ -123,6 +123,8 @@ footer{padding:2.2rem 1.25rem calc(env(safe-area-inset-bottom,0px) + 2.4rem);tex
 footer p{margin:.4rem 0 0;font:500 .95rem Cinzel,serif;letter-spacing:.08em}
 footer a{color:var(--gold2);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:2px;white-space:nowrap}
 footer a:hover{color:#fff;border-color:var(--gold2)}
+.footer-link-arrow{display:inline-block;margin-left:.3em;font-size:.95em;transition:transform .2s ease}
+footer a:hover .footer-link-arrow,footer a:focus-visible .footer-link-arrow{transform:translate(2px,-2px)}
 
 /* ---------- REVEAL ---------- */
 .js .rv{opacity:0;translate:0 20px;transition:opacity 1s ease,translate 1s ease}

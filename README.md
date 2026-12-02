@@ -78,6 +78,8 @@ JavaScript, CSS and all frames embedded. Useful for hosts that accept a single f
 .
 ├── .github/workflows/deploy.yml   GitHub Pages workflow
 ├── public/
+│   ├── contact_sheet.jpg         preview of the edited animation frames
+│   ├── manifest.json             frame count, dimensions and edit notes
 │   ├── frames/                    191 animation frames (WebP)
 │   ├── favicon.svg
 │   └── .nojekyll

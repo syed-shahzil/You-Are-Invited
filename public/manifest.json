@@ -1,0 +1,25 @@
+{
+  "frame_count": 191,
+  "fps": 24,
+  "width": 640,
+  "height": 360,
+  "duration_seconds": 7.958,
+  "format": "webp",
+  "quality": 82,
+  "naming": "frames/frame_0001.webp ... frames/frame_0191.webp",
+  "total_frames_size_bytes": 3447432,
+  "total_frames_size_mb": 3.29,
+  "edits": [
+    "Black first frame removed, frames renumbered",
+    "Names swapped: bride (d/o Syed Dayyan Ahmed Shah) on top, groom (Syed Sibt-e-Hassan) below, in deep burgundy script",
+    "Modern typography: Playfair Display heading, tracked Jost subtitle, Dancing Script names, Aref Ruqaa Arabic",
+    "Text fade-in follows original video timing; card motion untouched"
+  ],
+  "source": {
+    "width": 640,
+    "height": 360,
+    "aspect": "16:9",
+    "duration_seconds": 8.0,
+    "note": "Source is landscape 16:9, not 9:16; frames kept at native size, no crop/stretch/upscale."
+  }
+}
